@@ -1,0 +1,10 @@
+module gator
+
+go 1.25.0
+
+replace example.com/internal => ./internal
+
+require (
+	github.com/google/uuid v1.6.0 // indirect
+	github.com/lib/pq v1.11.2 // indirect
+)
